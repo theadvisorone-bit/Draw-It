@@ -1,0 +1,16 @@
+{
+ "name": "Draw It",
+ "short_name": "Draw It",
+ "start_url": "./",
+ "display": "standalone",
+ "orientation": "landscape",
+ "background_color": "#000",
+ "theme_color": "#000",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "1254x1254",
+   "type": "image/png"
+  }
+ ]
+}
